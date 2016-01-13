@@ -1,0 +1,1 @@
+perfectionist, curious, busy, outdoorsy, energetic, hungry, weird, quiet, shy, entertaining, funny, friendly, encouraging, too ambitious, crazy, creative, hard-working, diligent, self-critiquing, bacon-eater <--haha--> animal-lover, 
